@@ -35,9 +35,9 @@ dependencies = [
 
 [[package]]
 name = "eikogram"
-version = "0.1.0"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "99299f34e318b05063659a8f7b9b27c974d7cff38016e6026cc99fa12945325c"
+checksum = "752013d1692ef572c40d7bb28375449d0355b400bf9541977a4fb979e0417fa3"
 
 [[package]]
 name = "eikomatrix"
